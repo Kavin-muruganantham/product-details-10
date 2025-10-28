@@ -162,7 +162,6 @@
 .main-product-image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
   object-position: center;
   transition: transform 0.5s ease;
   transform-origin: center center;
@@ -312,7 +311,6 @@
 .thumbnail-image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
   object-position: center;
   transition: transform 0.3s ease;
   display: block;
@@ -574,7 +572,6 @@
 .thumbnail-gallery[data-count="3"] .thumbnail-image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
 }
 
 .thumbnail-gallery[data-count="4"] .thumbnail-container,

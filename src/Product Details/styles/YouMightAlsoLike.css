@@ -234,7 +234,6 @@
 .you-might-also-like-image {
   width: 100%;
   height: 100%;
-  object-fit: cover;
   transition: transform 0.5s ease, opacity 0.3s ease; /* Smooth zoom and fade on image change */
 }
 
