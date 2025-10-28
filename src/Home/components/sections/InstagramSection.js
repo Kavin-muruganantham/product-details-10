@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaInstagram } from 'react-icons/fa';
-import { getSocialMediaUrl } from '../../../config/appIds.js';
+import { getSocialMediaUrl } from '../../../Product Details/sections/productDetailsConfig.js';
 import '../styles/InstagramSection.css';
 
 // Sample image URLs - replace with your actual images

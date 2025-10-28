@@ -4,7 +4,8 @@ import { FiShoppingBag, FiSearch } from 'react-icons/fi';
 import { getProductsController } from 'shops-query/src/modules/products/index.js';
 import { addProductToCart, getProductCartStatus } from '../../common/utils/cartUtils';
 import { useToast } from '../../common/sections/Toast';
-import { HOME_CONFIG, IMAGE_PREFIX, formatPrice, CAROUSEL_CONFIG } from '../../config/appIds.js';
+import { HOME_CONFIG, IMAGE_PREFIX } from '../../config/appIds.js';
+import { formatPrice, CAROUSEL_CONFIG } from './productDetailsConfig.js';
 import '../styles/YouMightAlsoLike.css';
 
 // Arrow icons for navigation
